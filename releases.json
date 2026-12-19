@@ -1,6 +1,6 @@
 {
   "index_schema": 1,
-  "generated": "2026-12-19T01:07:23Z",
+  "generated": "2026-12-19T13:55:38Z",
   "releases": [
     {
       "project": "application",
@@ -1788,6 +1788,7 @@
       "project": "infrastructure",
       "version": "1.0.0",
       "channels": [
+        "stable",
         "beta"
       ],
       "status": "current",

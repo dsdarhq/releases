@@ -1,0 +1,57 @@
+{
+  "index_schema": 1,
+  "channel": "stable",
+  "generated": "2026-12-19T13:55:38Z",
+  "infrastructure": {
+    "latest": "1.0.0",
+    "manifest_url": "https://releases.dsdar.com/infra/1.0.0/manifest.json",
+    "manifest_sha256": "53aad390df1faf0a5c6552e21f54f0eab1cf9ef1e29f9c3ecd214fea04b328e6",
+    "minimum_secure": "1.0.0",
+    "minimum_supported": "1.0.0"
+  },
+  "application": {
+    "latest": "2.40.2",
+    "manifest_url": "https://releases.dsdar.com/app/2.40.2/manifest.json",
+    "manifest_sha256": "6405335a4b707d2847a91093edfcc8f18c0aaf7b024be3cf7f1c49476e7caade",
+    "minimum_secure": "2.0.0",
+    "minimum_supported": "2.0.0"
+  },
+  "models": {
+    "pi3": {
+      "infrastructure": {
+        "latest": "1.0.0",
+        "manifest_url": "https://releases.dsdar.com/infra/1.0.0/manifest.json",
+        "manifest_sha256": "53aad390df1faf0a5c6552e21f54f0eab1cf9ef1e29f9c3ecd214fea04b328e6"
+      },
+      "application": {
+        "latest": "2.40.2",
+        "manifest_url": "https://releases.dsdar.com/app/2.40.2/manifest.json",
+        "manifest_sha256": "6405335a4b707d2847a91093edfcc8f18c0aaf7b024be3cf7f1c49476e7caade"
+      }
+    },
+    "pi4": {
+      "infrastructure": {
+        "latest": "1.0.0",
+        "manifest_url": "https://releases.dsdar.com/infra/1.0.0/manifest.json",
+        "manifest_sha256": "53aad390df1faf0a5c6552e21f54f0eab1cf9ef1e29f9c3ecd214fea04b328e6"
+      },
+      "application": {
+        "latest": "2.40.2",
+        "manifest_url": "https://releases.dsdar.com/app/2.40.2/manifest.json",
+        "manifest_sha256": "6405335a4b707d2847a91093edfcc8f18c0aaf7b024be3cf7f1c49476e7caade"
+      }
+    },
+    "pi5": {
+      "infrastructure": {
+        "latest": "1.0.0",
+        "manifest_url": "https://releases.dsdar.com/infra/1.0.0/manifest.json",
+        "manifest_sha256": "53aad390df1faf0a5c6552e21f54f0eab1cf9ef1e29f9c3ecd214fea04b328e6"
+      },
+      "application": {
+        "latest": "2.40.2",
+        "manifest_url": "https://releases.dsdar.com/app/2.40.2/manifest.json",
+        "manifest_sha256": "6405335a4b707d2847a91093edfcc8f18c0aaf7b024be3cf7f1c49476e7caade"
+      }
+    }
+  }
+}
