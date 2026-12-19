@@ -1,7 +1,7 @@
 {
   "index_schema": 1,
   "channel": "beta",
-  "generated": "2026-12-19T13:55:38Z",
+  "generated": "2026-12-19T13:56:11Z",
   "infrastructure": {
     "latest": "1.0.0",
     "manifest_url": "https://releases.dsdar.com/infra/1.0.0/manifest.json",
