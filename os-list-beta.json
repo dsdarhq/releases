@@ -38,6 +38,21 @@
         "pi3-64bit",
         "pi4-64bit"
       ]
+    },
+    {
+      "name": "DSDAR Home Management (Pi 3 / Pi 4)",
+      "description": "DSDAR Home Management Image 0.1.0. Sets itself up from a phone: releases.dsdar.com/setup.html",
+      "icon": "https://downloads.raspberrypi.com/imager/icons/RPi_4.png",
+      "url": "https://github.com/dsdarhq/releases/releases/download/management-image-v0.1.0/home-management-pi3-0.1.0.img.xz",
+      "extract_size": 3078619136,
+      "extract_sha256": "453dcacf7784d540b2795baa8750e3f53e1fe03802bae158c750d614aeeb08a2",
+      "image_download_size": 620759220,
+      "image_download_sha256": "8e3c172341e603021ab61062bb78ac232c7eacf7eb06c607ce36e57ae2965fb0",
+      "release_date": "2026-12-19",
+      "devices": [
+        "pi3-64bit",
+        "pi4-64bit"
+      ]
     }
   ]
 }
