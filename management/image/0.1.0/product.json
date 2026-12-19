@@ -1,0 +1,18 @@
+{
+  "id": "management",
+  "name": "DSDAR Home Management System",
+  "app_label": "Home Management",
+  "imager_name": "DSDAR Home Management",
+  "image_prefix": "home-management",
+  "hotspot": "Management-Setup",
+  "setup_name": "management.setup",
+  "short_name": "mgmt",
+  "app_name": "management",
+  "hostname_prefix": "management",
+  "user": "management",
+  "dist_url": "https://releases.dsdar.com/management",
+  "channel": "stable",
+  "pi_kind": "house-manager",
+  "mdns_service": "_house-manager._tcp",
+  "restore_from_usb": false
+}
