@@ -1,0 +1,70 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.42.0",
+  "released": "2026-12-19T16:20:36Z",
+  "git_commit": "d33dd00130a0ace292e4966626d1cdfcd3ff5c75",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Fuses: type \"Mini fuse 15A blue\" and its size, amps and color fill in. Pick lists show the colors, and a blue mini fuse with no amps offers 15 A, one tap to accept.",
+      "The same for screws, bolts and nails, wire connectors, brackets and hinges, drill bits, wheels and sandpaper, lumber, paint, spray paint, breakers and wire.",
+      "Find them by size: \"#8 screws\", \"fuse 15A\", \"2x4\" or \"drill bit 1/4\". Inches and millimeters match each other.",
+      "New types: Fuses, Wire Connectors, Spray Paint, Drill Bits, Wheels & Abrasives.",
+      "While a backup is being restored, every page says so instead of \"Something went wrong\", and loads your things by itself when it's done.",
+      "After a restore on a new Pi, Google Drive no longer looks connected when it isn't, and connecting it again works."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.17.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.1.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.4.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.3.0",
+      "TABLES_KEYS.sql": "2.3.0",
+      "TABLE_SEED.sql": "2.12.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.12.0",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.0.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.12.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.0.0",
+      "EXAMPLE.sql": "2.3.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.42.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:55a60c70befe88608ede7c8c94d9fc492c4d450161e14863cd146ce2741d106f"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.42.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:22867765056dbb6c0b9debe6194e8a8f87b97a629bbe9f81383c6eb4a7c3fe17"
+    }
+  ]
+}
