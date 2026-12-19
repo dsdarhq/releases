@@ -1,11 +1,11 @@
 {
   "index_schema": 1,
   "channel": "beta",
-  "generated": "2026-12-19T16:20:37Z",
+  "generated": "2026-12-19T20:47:20Z",
   "infrastructure": {
-    "latest": "1.0.1",
-    "manifest_url": "https://releases.dsdar.com/infra/1.0.1/manifest.json",
-    "manifest_sha256": "df07504185ad4a25e32ed801f9cfb520621591790cb655182f86c7b090d00e3a",
+    "latest": "1.0.2",
+    "manifest_url": "https://releases.dsdar.com/infra/1.0.2/manifest.json",
+    "manifest_sha256": "48369eec5a75d1a493f8457babbf9e6fb509a6ad70719ce2a201c9b066eb52b1",
     "minimum_secure": "0.1.0-beta.1",
     "minimum_supported": "0.1.0-beta.1"
   },
@@ -19,9 +19,9 @@
   "models": {
     "pi3": {
       "infrastructure": {
-        "latest": "1.0.1",
-        "manifest_url": "https://releases.dsdar.com/infra/1.0.1/manifest.json",
-        "manifest_sha256": "df07504185ad4a25e32ed801f9cfb520621591790cb655182f86c7b090d00e3a"
+        "latest": "1.0.2",
+        "manifest_url": "https://releases.dsdar.com/infra/1.0.2/manifest.json",
+        "manifest_sha256": "48369eec5a75d1a493f8457babbf9e6fb509a6ad70719ce2a201c9b066eb52b1"
       },
       "application": {
         "latest": "2.42.0",
@@ -31,9 +31,9 @@
     },
     "pi4": {
       "infrastructure": {
-        "latest": "1.0.1",
-        "manifest_url": "https://releases.dsdar.com/infra/1.0.1/manifest.json",
-        "manifest_sha256": "df07504185ad4a25e32ed801f9cfb520621591790cb655182f86c7b090d00e3a"
+        "latest": "1.0.2",
+        "manifest_url": "https://releases.dsdar.com/infra/1.0.2/manifest.json",
+        "manifest_sha256": "48369eec5a75d1a493f8457babbf9e6fb509a6ad70719ce2a201c9b066eb52b1"
       },
       "application": {
         "latest": "2.42.0",
@@ -43,9 +43,9 @@
     },
     "pi5": {
       "infrastructure": {
-        "latest": "1.0.1",
-        "manifest_url": "https://releases.dsdar.com/infra/1.0.1/manifest.json",
-        "manifest_sha256": "df07504185ad4a25e32ed801f9cfb520621591790cb655182f86c7b090d00e3a"
+        "latest": "1.0.2",
+        "manifest_url": "https://releases.dsdar.com/infra/1.0.2/manifest.json",
+        "manifest_sha256": "48369eec5a75d1a493f8457babbf9e6fb509a6ad70719ce2a201c9b066eb52b1"
       },
       "application": {
         "latest": "2.42.0",
