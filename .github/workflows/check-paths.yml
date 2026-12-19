@@ -7,6 +7,7 @@
 #   - Inventory's commits ("Publish application|infrastructure|image|platform ...", "Build image ...",
 #     "Promote ... to stable") may not
 #     change management/;
+#   - the site's own "Publish management card ..." commits may change only os-list-beta.json;
 #   - any other commit by the release bot is flagged too. Commits the owner makes by hand are not checked.
 # It catches mistakes; it is not a lock (a key that can write here can also change this file). A failed run emails
 # the owner; undo the commit with git revert.
@@ -48,6 +49,12 @@ jobs:
                 outside=$(printf '%s\n' "$files" | grep -v '^management/' || true)
                 if [ -n "$outside" ]; then
                   echo "::error::$c ($subject) is a Management commit but changes files outside management/:"
+                  printf '  %s\n' $outside; bad=1
+                fi ;;
+              "Publish management card "*)
+                outside=$(printf '%s\n' "$files" | grep -vx 'os-list-beta.json' || true)
+                if [ -n "$outside" ]; then
+                  echo "::error::$c ($subject) adds Management's card but changes more than os-list-beta.json:"
                   printf '  %s\n' $outside; bad=1
                 fi ;;
               "Publish application "*|"Publish infrastructure "*|"Publish image "*|"Publish platform "*|"Build image "*|"Promote "*)
