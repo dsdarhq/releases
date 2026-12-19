@@ -1,0 +1,27 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "0.2.0",
+  "released": "2026-12-19T21:17:43Z",
+  "git_commit": "6b08b08955a9ec36fbbff041ea2a8ab488cb03a1",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "The System page now has the same cards as DSDAR Inventory. Cards that don't work yet say \"Coming later\".",
+      "Open on a phone: scan a code on the System page to open Home Management.",
+      "Fixes the first install stopping near the end."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.14.0 <1.0.0"
+  },
+  "components": [
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "0.2.0",
+      "image": "ghcr.io/dsdarhq/management/web",
+      "digest": "sha256:a09788a79297a8338022552534e49aff33222b70d24e74298e76b31123301ab0"
+    }
+  ]
+}
