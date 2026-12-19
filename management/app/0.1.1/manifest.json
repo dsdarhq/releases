@@ -1,0 +1,22 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "0.1.1",
+  "released": "2026-12-19T14:00:17Z",
+  "git_commit": "aedeadd67616bc1598188dd4b1dd8761d463f378",
+  "update": {
+    "type": "recommended"
+  },
+  "requires": {
+    "contract": ">=0.14.0 <1.0.0"
+  },
+  "components": [
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "0.1.1",
+      "image": "ghcr.io/dsdarhq/management/web",
+      "digest": "sha256:683d54745b4dbfd348d334045d02f2decdebe90df0d79bf7e2548fd55dfa83cb"
+    }
+  ]
+}
