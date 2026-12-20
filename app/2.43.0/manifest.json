@@ -1,0 +1,69 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.43.0",
+  "released": "2026-12-20T03:46:26Z",
+  "git_commit": "2c7da95f362af796a7a52f7a17ad5f7c242224ef",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "If an update doesn't finish, every page says so. One tap takes you to Updates, which says what happened and has Try the update again.",
+      "Changing the home address is safe: the Pi checks the name while you type (available, or who has it, with a free one to use), and the old address keeps working, so labels and NFC tags don't break.",
+      "Any name works now, for example reynolds.local. Before, a name that didn't start with \"inventory\" would have been refused by the Pi itself.",
+      "Print how to open it: a page for the fridge with the code to scan, the address, and what to try if it doesn't open.",
+      "Safer: a website open on a phone or PC at home can't change anything in your inventory."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.18.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.1.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.4.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.3.0",
+      "TABLES_KEYS.sql": "2.3.0",
+      "TABLE_SEED.sql": "2.13.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.12.0",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.0.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.12.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.0.0",
+      "EXAMPLE.sql": "2.3.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.43.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:eb1e7c87bdc317e44888f494c7696e0effe4a9bbd6203cf6570a01ea2d9fe75f"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.43.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:a38b52b93e0eb0cca1fb3463e2339992b3d0bdb8cad84515c99b41c351d4a4ee"
+    }
+  ]
+}
