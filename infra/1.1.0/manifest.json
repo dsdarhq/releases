@@ -1,0 +1,75 @@
+{
+  "manifest_schema": 1,
+  "project": "infrastructure",
+  "version": "1.1.0",
+  "released": "2026-12-20T03:42:20Z",
+  "git_commit": "2c7da95f362af796a7a52f7a17ad5f7c242224ef",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "A name is checked on your home network before it becomes the home address: free or not, who has it, and a free one to use instead.",
+      "After a change of the home address, this Pi goes on answering to the old one, so printed labels, NFC tags and bookmarks keep working.",
+      "A TV or monitor plugged into the Pi shows the address to open.",
+      "An update that was cut off (a power cut, for example) is noticed within a minute after the Pi is back, and can always be tried again, even when the versions already match.",
+      "If the first setup of a new Pi stops near the end, the app says so and can try again.",
+      "An app can have its own program on the Pi without a database (for Home Management)."
+    ]
+  },
+  "provides": {
+    "contract": ">=0.3.0 <0.18.0"
+  },
+  "supports": {
+    "hardware": [
+      "pi3b",
+      "pi3b+",
+      "pi4b"
+    ],
+    "os": [
+      {
+        "id": "debian",
+        "codename": "bookworm",
+        "arch": "arm64"
+      },
+      {
+        "id": "debian",
+        "codename": "trixie",
+        "arch": "arm64"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "bootstrap",
+      "kind": "asset",
+      "version": "1.1.0",
+      "url": "https://releases.dsdar.com/infra/1.1.0/bootstrap.sh",
+      "sha256": "c4bf09d5ef88c522c832bbc0fb5296c51271d37f520f8b69e89567dbb639e40a"
+    },
+    {
+      "name": "ansible-bundle",
+      "kind": "asset",
+      "version": "1.1.0",
+      "url": "https://releases.dsdar.com/infra/1.1.0/ansible-bundle.tar.gz",
+      "sha256": "51167d8d56c36540d9b161dfff56b3db527c89cb39a826a08afc8c2b4095e008"
+    },
+    {
+      "name": "node-agent",
+      "kind": "image",
+      "version": "1.1.0",
+      "image": "ghcr.io/dsdarhq/inventory/node-agent",
+      "digest": "sha256:7c547c750b6a53f72733ac1afe10c048f00d264bb9667930e1455cc8f706c55b"
+    },
+    {
+      "name": "mysql",
+      "kind": "image",
+      "version": "8.4.13.1",
+      "image": "mysql",
+      "digest": "sha256:2eefa37102820b382a2655dd5f0d3c237dc9e7101881cf8606f0552b134676ac"
+    },
+    {
+      "name": "docker-engine",
+      "kind": "pinned",
+      "version": "29.9.2"
+    }
+  ]
+}
