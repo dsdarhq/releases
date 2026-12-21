@@ -1,0 +1,68 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.44.0",
+  "released": "2026-12-21T23:34:07Z",
+  "git_commit": "b2055faa11dae7e020dc92fe8dd1e597d36a9521",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Restart this Pi from the System page, under This Pi: one tap and a Yes. The page says when it is back. It says no while an update, a setup or a backup is running. Needs Services 1.2.0.",
+      "Tag for this Pi, on the System page: write the NFC sticker for the Pi's own case, with nothing to type. No Android phone? Print a code instead.",
+      "After restoring your backup on a new Pi, the app says so and helps with the new Pi's tag. Labels and tags on your places stay as they are.",
+      "Opened by the Pi's permanent name, the app moves on to the home address you chose."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.19.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.1.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.4.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.3.0",
+      "TABLES_KEYS.sql": "2.3.0",
+      "TABLE_SEED.sql": "2.14.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.12.0",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.0.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.12.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.0.0",
+      "EXAMPLE.sql": "2.3.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.44.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:6fa33932fd05601053a1e76cca388d6f64b860348ea0b31ba7691f57b7668178"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.44.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:9e5996c7ea4aeb145c2cd0332caaad0315327f6eb9ab8a8e04338ccbddccb7c3"
+    }
+  ]
+}
