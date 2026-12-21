@@ -1,0 +1,35 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "0.3.0",
+  "released": "2026-12-21T15:11:12Z",
+  "git_commit": "feef775c655dbbb539512ab22382c1f26523071e",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Updates on the System page: see a new release and what changed, and install it with \"Update now\".",
+      "If an update doesn't finish, every page shows a notice. Tap it to see what happened and try again.",
+      "Choose where updates come from: Stable or Beta."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.17.0 <1.0.0",
+    "infrastructure": "1.1.0"
+  },
+  "components": [
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "0.3.0",
+      "image": "ghcr.io/dsdarhq/management/web",
+      "digest": "sha256:b146d90cbe7b03cbd75a8d2bd65973520ce0dd322fad87960731916baf15b17d"
+    },
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "0.3.0",
+      "image": "ghcr.io/dsdarhq/management/api",
+      "digest": "sha256:03cb31f34dcb99695ac664d30f79913e9856c5e755ba8c954b7eb7db477a22f9"
+    }
+  ]
+}
