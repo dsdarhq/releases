@@ -1,0 +1,70 @@
+{
+  "manifest_schema": 1,
+  "project": "infrastructure",
+  "version": "1.2.2",
+  "released": "2026-12-22T21:53:09Z",
+  "git_commit": "1464254c5599b7b927316fd4f7127e8174925e0d",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Opened by the Pi's permanent name or its tag, a phone no longer says \"Couldn't reach your inventory\" while the Pi is fine."
+    ]
+  },
+  "provides": {
+    "contract": ">=0.3.0 <0.19.0"
+  },
+  "supports": {
+    "hardware": [
+      "pi3b",
+      "pi3b+",
+      "pi4b"
+    ],
+    "os": [
+      {
+        "id": "debian",
+        "codename": "bookworm",
+        "arch": "arm64"
+      },
+      {
+        "id": "debian",
+        "codename": "trixie",
+        "arch": "arm64"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "bootstrap",
+      "kind": "asset",
+      "version": "1.2.2",
+      "url": "https://releases.dsdar.com/infra/1.2.2/bootstrap.sh",
+      "sha256": "c4bf09d5ef88c522c832bbc0fb5296c51271d37f520f8b69e89567dbb639e40a"
+    },
+    {
+      "name": "ansible-bundle",
+      "kind": "asset",
+      "version": "1.2.2",
+      "url": "https://releases.dsdar.com/infra/1.2.2/ansible-bundle.tar.gz",
+      "sha256": "fd34f4945af201c89a68c467a2c684c71016a2529158b1ad6591185962703f23"
+    },
+    {
+      "name": "node-agent",
+      "kind": "image",
+      "version": "1.2.2",
+      "image": "ghcr.io/dsdarhq/inventory/node-agent",
+      "digest": "sha256:ff38b1ae22b9a4fc4cb20cb6b8ba3b082fe80179aa342cd6eaf750a667537cf4"
+    },
+    {
+      "name": "mysql",
+      "kind": "image",
+      "version": "8.4.13.1",
+      "image": "mysql",
+      "digest": "sha256:40cbe63f35f4ebcf8261d4bf3eceabce8a7d0043fef38b36315206a0c91a60ea"
+    },
+    {
+      "name": "docker-engine",
+      "kind": "pinned",
+      "version": "29.9.2"
+    }
+  ]
+}
