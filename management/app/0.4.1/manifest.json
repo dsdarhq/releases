@@ -1,0 +1,33 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "0.4.1",
+  "released": "2026-12-22T21:01:03Z",
+  "git_commit": "55f8fa97bb293b9662eb54a1e4c72729a9371d6f",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Fixes installs and updates that stopped partway, by using the corrected shared Services 1.2.1."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.17.0 <1.0.0",
+    "infrastructure": "1.1.0"
+  },
+  "components": [
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "0.4.1",
+      "image": "ghcr.io/dsdarhq/management/web",
+      "digest": "sha256:0c25800c2252a08889a1d13b5c007ec0937351cad231eb9e8b8d7302e56a5662"
+    },
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "0.4.1",
+      "image": "ghcr.io/dsdarhq/management/api",
+      "digest": "sha256:5553b3ec21c5053e0edc13476c06a5a2a1a12570b5f1eeaf702c5ec4b754b50d"
+    }
+  ]
+}
