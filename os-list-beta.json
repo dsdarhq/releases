@@ -25,21 +25,6 @@
   },
   "os_list": [
     {
-      "name": "DSDAR Inventory (Pi 3 / Pi 4)",
-      "description": "DSDAR Inventory Image 1.0.0. Sets itself up from a phone: releases.dsdar.com/setup.html",
-      "icon": "https://downloads.raspberrypi.com/imager/icons/RPi_4.png",
-      "url": "https://github.com/dsdarhq/releases/releases/download/image-v1.0.0/home-inventory-pi3-1.0.0.img.xz",
-      "extract_size": 3424649216,
-      "extract_sha256": "98943458c3238112e47301b4b1002cfb53e2dbf9f1cb034516c5ca412de9d902",
-      "image_download_size": 843487856,
-      "image_download_sha256": "74cb8e72ce6bf735c584f2cd6a3418317b43e5688a22daa96b03b8587b8f964b",
-      "release_date": "2026-12-19",
-      "devices": [
-        "pi3-64bit",
-        "pi4-64bit"
-      ]
-    },
-    {
       "name": "DSDAR Home Management (Pi 3 / Pi 4)",
       "description": "DSDAR Home Management Image 0.1.0. Sets itself up from a phone: releases.dsdar.com/setup.html",
       "icon": "https://downloads.raspberrypi.com/imager/icons/RPi_4.png",
@@ -49,6 +34,21 @@
       "image_download_size": 620759220,
       "image_download_sha256": "8e3c172341e603021ab61062bb78ac232c7eacf7eb06c607ce36e57ae2965fb0",
       "release_date": "2026-12-19",
+      "devices": [
+        "pi3-64bit",
+        "pi4-64bit"
+      ]
+    },
+    {
+      "name": "DSDAR Inventory (Pi 3 / Pi 4)",
+      "description": "DSDAR Inventory Image 1.1.0. Sets itself up from a phone: releases.dsdar.com/setup.html",
+      "icon": "https://downloads.raspberrypi.com/imager/icons/RPi_4.png",
+      "url": "https://github.com/dsdarhq/releases/releases/download/image-v1.1.0/home-inventory-pi3-1.1.0.img.xz",
+      "extract_size": 3424649216,
+      "extract_sha256": "2e3eda8dc40fcbe204db4be90ae015367d62765a5dd96d2f1c85f6280e76bdfe",
+      "image_download_size": 842423592,
+      "image_download_sha256": "c62924be5a80809343ef7205396e815c3d033d4a25884a2637778dd7e812bc18",
+      "release_date": "2026-12-23",
       "devices": [
         "pi3-64bit",
         "pi4-64bit"
