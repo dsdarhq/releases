@@ -1,0 +1,67 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.44.2",
+  "released": "2026-12-23T21:44:59Z",
+  "git_commit": "2b34bfaba71e114c6b52ef21fa71b936074ee702",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Add an NFC tag right where you add or open a storage location, under its QR label. Before, it was only on the location's phone page.",
+      "Writing a location's tag on an Android phone needs no other app and no setup: one button opens the tag writer with the place filled in.",
+      "Copy buttons work on the plain home address, and say when they have copied."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.19.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.1.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.4.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.3.0",
+      "TABLES_KEYS.sql": "2.3.0",
+      "TABLE_SEED.sql": "2.14.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.12.0",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.0.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.12.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.0.0",
+      "EXAMPLE.sql": "2.3.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.44.2",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:20e68bf360bcbb1f3fde81133f015ff8e58f3d877cc59b904796c756dcb3740a"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.44.2",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:319012cc47745a432e590dba1fbae5191ab211628ce3a1f452caa85589c614dc"
+    }
+  ]
+}
