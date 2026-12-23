@@ -1,0 +1,116 @@
+# Copied to dsdarhq/releases (as .github/workflows/build-tinnitus-card.yml) by image-release.yml; edit it in the
+# Inventory repository.
+# Builds DSDAR Tinnitus's card when its release workflow (dsdarhq/tinnitus image-release.yml) pushes
+# tinnitus/image/request.json, the same way as Management's (contract/names.md "A second product's card"). Tinnitus's key may write only under tinnitus/,
+# so it sends its profile and a request; this workflow builds from the published platform kit, attaches the card to its
+# own Release, and adds it to os-list-beta.json. Never os-list.json: that takes a promotion.
+name: build-tinnitus-card
+
+on:
+  push:
+    branches: [main]
+    paths: ["tinnitus/image/request.json"]
+
+permissions:
+  contents: write
+  pages: write
+
+# The same group as build-image: both write os-list-beta.json, one at a time.
+concurrency:
+  group: build-image
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check the request and the profile
+        run: |
+          python3 - <<'PY' >> "$GITHUB_ENV"
+          import hashlib, json, re, sys
+          from pathlib import Path
+          def need(ok, why):
+              if not ok:
+                  sys.exit(f"::error::tinnitus/image/request.json: {why}")
+          request = json.loads(Path("tinnitus/image/request.json").read_text())
+          need(set(request) == {"version", "platform", "kit_sha256", "models"}, "needs version, platform, kit_sha256 and models only")
+          version, platform, sha = (str(request[k]) for k in ("version", "platform", "kit_sha256"))
+          need(re.fullmatch(r"\d+\.\d+\.\d+(-[0-9A-Za-z]+(\.[0-9A-Za-z]+)*)?", version), "odd version")
+          need(re.fullmatch(r"\d+\.\d+\.\d+", platform), "odd platform version")
+          need(re.fullmatch(r"[0-9a-f]{64}", sha), "odd kit_sha256")
+          need(request["models"] == ["pi3"], 'models must be ["pi3"]: one card, offered for Pi 3 and Pi 4')
+          kit = Path(f"platform/{platform}/kit.tar.gz")
+          need(kit.is_file(), f"platform {platform} is not published")
+          need(hashlib.sha256(kit.read_bytes()).hexdigest() == sha, "kit_sha256 does not match the published kit")
+          profile_path = Path(f"tinnitus/image/{version}/product.json")
+          need(profile_path.is_file(), f"{profile_path} is missing")
+          profile = json.loads(profile_path.read_text())
+          for key, value in (("id", "tinnitus"), ("image_prefix", "dsdar-tinnitus"),
+                             ("imager_name", "DSDAR Tinnitus"),
+                             ("dist_url", "https://releases.dsdar.com/tinnitus")):
+              need(profile.get(key) == value, f"product.json {key} must be {value}")
+          print(f"VERSION={version}")
+          print(f"KIT={kit}")
+          print(f"PROFILE={profile_path}")
+          PY
+
+      - name: The version has no Release yet
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view "tinnitus-image-v$VERSION" >/dev/null 2>&1; then
+            echo "::error::tinnitus-image-v$VERSION is already published. Use a new version."; exit 1
+          fi
+
+      - uses: docker/setup-qemu-action@v3
+        with:
+          platforms: arm64
+
+      # No database program on this card: Tinnitus has no database. The profile's config_txt adds its sound overlay.
+      - name: Build
+        run: |
+          mkdir "$RUNNER_TEMP/kit"
+          tar -xzf "$KIT" -C "$RUNNER_TEMP/kit"
+          # Tinnitus's sound card needs a kit that applies the profile's config_txt (platform release after 0.3.0).
+          grep -q config_txt "$RUNNER_TEMP/kit/image/build.sh" \
+            || { echo "::error::platform kit $KIT doesn't apply config_txt; use a newer platform release"; exit 1; }
+          cp "$PROFILE" "$RUNNER_TEMP/kit/product.json"
+          sudo bash "$RUNNER_TEMP/kit/image/build.sh" --model pi3 --version "$VERSION" --out "$RUNNER_TEMP/out" \
+            --product "$RUNNER_TEMP/kit/product.json"
+
+      - name: Publish the Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          flags=""
+          case "$VERSION" in *-*) flags="--prerelease" ;; esac
+          # shellcheck disable=SC2086
+          gh release create "tinnitus-image-v$VERSION" "$RUNNER_TEMP"/out/*.img.xz $flags --target main --latest=false \
+            --title "DSDAR Tinnitus image $VERSION" \
+            --notes "Card image. Write it with Raspberry Pi Imager."
+
+      - name: Update the Imager test list
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          cp os-list-beta.json "$RUNNER_TEMP/before.json"
+          for info in "$RUNNER_TEMP"/out/*.json; do
+            python3 "$RUNNER_TEMP/kit/image/make_oslist.py" --list os-list-beta.json --info "$info" \
+              --product "$RUNNER_TEMP/kit/product.json" \
+              --url "https://github.com/$GITHUB_REPOSITORY/releases/download/tinnitus-image-v$VERSION"
+          done
+          # Every other product's entry stays exactly as it was.
+          python3 - "$RUNNER_TEMP/before.json" os-list-beta.json <<'PY'
+          import json, sys
+          others = lambda p: [e for e in json.load(open(p))["os_list"] if not e["name"].startswith("DSDAR Tinnitus (")]
+          assert others(sys.argv[1]) == others(sys.argv[2]), "another product's entry changed"
+          PY
+          git add os-list-beta.json
+          git commit -m "Publish tinnitus card $VERSION"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || true

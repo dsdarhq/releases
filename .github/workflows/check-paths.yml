@@ -1,13 +1,15 @@
 # Copied to dsdarhq/releases by image-release.yml (as .github/workflows/check-paths.yml); edit it in the Inventory
 # repository.
 #
-# Two products publish to this site with their own deploy keys (owner, 2026-12-17). GitHub can't limit a deploy key
+# Three products publish to this site with their own deploy keys (owner, 2026-12-17). GitHub can't limit a deploy key
 # to one folder, so this flags a release commit that writes outside its product's part of the site:
 #   - Management's commits ("Management ..." messages) may change only management/;
+#   - Tinnitus's commits ("Tinnitus ..." messages) may change only tinnitus/;
 #   - Inventory's commits ("Publish application|infrastructure|image|platform ...", "Build image ...",
 #     "Promote ... to stable") may not
-#     change management/;
-#   - the site's own "Publish management card ..." commits may change only os-list-beta.json;
+#     change management/ or tinnitus/;
+#   - the site's own "Publish management card ..." and "Publish tinnitus card ..." commits may change only
+#     os-list-beta.json;
 #   - any other commit by the release bot is flagged too. Commits the owner makes by hand are not checked.
 # It catches mistakes; it is not a lock (a key that can write here can also change this file). A failed run emails
 # the owner; undo the commit with git revert.
@@ -51,6 +53,18 @@ jobs:
                   echo "::error::$c ($subject) is a Management commit but changes files outside management/:"
                   printf '  %s\n' $outside; bad=1
                 fi ;;
+              Tinnitus*)
+                outside=$(printf '%s\n' "$files" | grep -v '^tinnitus/' || true)
+                if [ -n "$outside" ]; then
+                  echo "::error::$c ($subject) is a Tinnitus commit but changes files outside tinnitus/:"
+                  printf '  %s\n' $outside; bad=1
+                fi ;;
+              "Publish tinnitus card "*)
+                outside=$(printf '%s\n' "$files" | grep -vx 'os-list-beta.json' || true)
+                if [ -n "$outside" ]; then
+                  echo "::error::$c ($subject) adds Tinnitus's card but changes more than os-list-beta.json:"
+                  printf '  %s\n' $outside; bad=1
+                fi ;;
               "Publish management card "*)
                 outside=$(printf '%s\n' "$files" | grep -vx 'os-list-beta.json' || true)
                 if [ -n "$outside" ]; then
@@ -58,9 +72,9 @@ jobs:
                   printf '  %s\n' $outside; bad=1
                 fi ;;
               "Publish application "*|"Publish infrastructure "*|"Publish image "*|"Publish platform "*|"Build image "*|"Promote "*)
-                inside=$(printf '%s\n' "$files" | grep '^management/' || true)
+                inside=$(printf '%s\n' "$files" | grep -E '^(management|tinnitus)/' || true)
                 if [ -n "$inside" ]; then
-                  echo "::error::$c ($subject) is an Inventory commit but changes management/:"
+                  echo "::error::$c ($subject) is an Inventory commit but changes management/ or tinnitus/:"
                   printf '  %s\n' $inside; bad=1
                 fi ;;
               *)
