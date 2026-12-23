@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "platform": "0.4.0",
+  "kit_sha256": "5ebd85a5c6db28a43a5556aa5e7a571f9042df8c6a20ce219e275a5455415979",
+  "models": [
+    "pi3"
+  ]
+}

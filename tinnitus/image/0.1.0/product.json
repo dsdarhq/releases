@@ -1,0 +1,34 @@
+{
+  "id": "tinnitus",
+  "name": "DSDAR Tinnitus Testbed",
+  "app_label": "Tinnitus Testbed",
+  "imager_name": "DSDAR Tinnitus",
+  "image_prefix": "dsdar-tinnitus",
+  "hotspot": "Tinnitus-Setup",
+  "setup_name": "tinnitus.setup",
+  "short_name": "tin",
+  "app_name": "tinnitus",
+  "hostname_prefix": "tinnitus",
+  "user": "tinnitus",
+  "dist_url": "https://releases.dsdar.com/tinnitus",
+  "channel": "stable",
+  "pi_kind": "tinnitus-testbed",
+  "mdns_service": "_tinnitus-testbed._tcp",
+  "restore_from_usb": false,
+  "config_txt": [
+    "dtparam=audio=off",
+    "dtoverlay=audioinjector-wm8731-audio"
+  ],
+  "devices": [
+    "/dev/snd",
+    "/dev/gpiochip0",
+    "/dev/ttyACM0"
+  ],
+  "device_groups": [
+    "audio",
+    "dialout",
+    "gpio"
+  ],
+  "app_data": "/data",
+  "web_mem_limit": "384m"
+}
