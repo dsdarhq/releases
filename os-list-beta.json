@@ -53,6 +53,21 @@
         "pi3-64bit",
         "pi4-64bit"
       ]
+    },
+    {
+      "name": "DSDAR Tinnitus (Pi 3 / Pi 4)",
+      "description": "DSDAR Tinnitus Image 0.1.0. Sets itself up from a phone: releases.dsdar.com/setup.html",
+      "icon": "https://downloads.raspberrypi.com/imager/icons/RPi_4.png",
+      "url": "https://github.com/dsdarhq/releases/releases/download/tinnitus-image-v0.1.0/dsdar-tinnitus-pi3-0.1.0.img.xz",
+      "extract_size": 3078619136,
+      "extract_sha256": "12bd94023a916971ce6746a778537abb70c8e78e64e00ed87e9a678c20a24a38",
+      "image_download_size": 618347032,
+      "image_download_sha256": "b20967836189b07ba10a83279bfd1ac7fd5c29df94fb90618b3aa0a3573b86b4",
+      "release_date": "2026-12-23",
+      "devices": [
+        "pi3-64bit",
+        "pi4-64bit"
+      ]
     }
   ]
 }
