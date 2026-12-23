@@ -1,0 +1,27 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "0.1.0",
+  "released": "2026-12-23T11:43:59Z",
+  "git_commit": "fd01415e62f6ee2ce6abb779bcac0fb453aba8f0",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "First Tinnitus app on the shared DSDAR Services: the Stage 1 testbed and its home page, with simulated stimulation.",
+      "Uses the Audio Injector sound card when present, and the Pico 2 when it is plugged in."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.17.0 <1.0.0",
+    "infrastructure": "1.2.2"
+  },
+  "components": [
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "0.1.0",
+      "image": "ghcr.io/dsdarhq/tinnitus/web",
+      "digest": "sha256:2cfe141e8f34d16a3ca59e43356084644d736771ec4c107699caf94447a6368d"
+    }
+  ]
+}
