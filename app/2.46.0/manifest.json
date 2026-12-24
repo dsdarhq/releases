@@ -1,0 +1,70 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.46.0",
+  "released": "2026-12-24T16:40:59Z",
+  "git_commit": "6e8cdfbe601e42cf49fd92d6d70ac61727318f2c",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "One tag button on every location and area: \ud83c\udff7 Add tag. It opens a panel to print a QR code or add an NFC sticker. Either one is enough.",
+      "Once it has one, the button says \u2713 Tagged, with QR, NFC or both. Tap it to reprogram, print again, add another or remove one.",
+      "The tag writer brings you back to your inventory by itself, and the tag is recorded: no more \"I wrote it\". Touching a tag the inventory didn't know about records it too.",
+      "\u24d8 next to Add NFC tag explains what to buy, where to stick it, and what happens when a phone touches it.",
+      "A location's page shows the picture you took of the room, not an older one.",
+      "Needs attention and Backups name this Pi's own address, not always inventory.local."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.20.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.2.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.4.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.4.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.14.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.14.1",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.0.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.13.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.0.0",
+      "EXAMPLE.sql": "2.4.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.46.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:db00c051c342a3db9f024b83d4fbf45694cef400a66ceb125c037646ca74e846"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.46.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:2f6894f21240ad69ff15f139db27dcd578c1ed07ab07241ff4c80c5832b49d5b"
+    }
+  ]
+}
