@@ -1,0 +1,74 @@
+{
+  "manifest_schema": 1,
+  "project": "infrastructure",
+  "version": "1.4.0",
+  "released": "2026-12-24T19:41:02Z",
+  "git_commit": "6a89d441d4494224b358cfe8e7cdef349adc335d",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "A press of Update now, Restart this Pi or a backup button is no longer sometimes lost.",
+      "The Pi's setup program (the setup hotspot and page) now gets its fixes with an update. Until now it only changed with a new card.",
+      "The daily backup works for every DSDAR product with a database, not only Home Inventory.",
+      "A backup file is never restored over data a Pi already has, on every product.",
+      "A backup says which product made it. A Pi only offers and restores its own product's backups. Home Inventory backups made before this still work."
+    ]
+  },
+  "provides": {
+    "contract": ">=0.3.0 <0.20.0"
+  },
+  "supports": {
+    "hardware": [
+      "pi3b",
+      "pi3b+",
+      "pi4b"
+    ],
+    "os": [
+      {
+        "id": "debian",
+        "codename": "bookworm",
+        "arch": "arm64"
+      },
+      {
+        "id": "debian",
+        "codename": "trixie",
+        "arch": "arm64"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "bootstrap",
+      "kind": "asset",
+      "version": "1.4.0",
+      "url": "https://releases.dsdar.com/infra/1.4.0/bootstrap.sh",
+      "sha256": "c4bf09d5ef88c522c832bbc0fb5296c51271d37f520f8b69e89567dbb639e40a"
+    },
+    {
+      "name": "ansible-bundle",
+      "kind": "asset",
+      "version": "1.4.0",
+      "url": "https://releases.dsdar.com/infra/1.4.0/ansible-bundle.tar.gz",
+      "sha256": "3fa66eda8864591e27f32bd534a462f082b1a9442876c849632dd73dbeab4ab1"
+    },
+    {
+      "name": "node-agent",
+      "kind": "image",
+      "version": "1.4.0",
+      "image": "ghcr.io/dsdarhq/inventory/node-agent",
+      "digest": "sha256:034378e7c7a6387e8fcdc16f38be1b9ecf4b61b83c545751d2a795100b46d0ad"
+    },
+    {
+      "name": "mysql",
+      "kind": "image",
+      "version": "8.4.13.1",
+      "image": "mysql",
+      "digest": "sha256:40cbe63f35f4ebcf8261d4bf3eceabce8a7d0043fef38b36315206a0c91a60ea"
+    },
+    {
+      "name": "docker-engine",
+      "kind": "pinned",
+      "version": "29.9.2"
+    }
+  ]
+}
