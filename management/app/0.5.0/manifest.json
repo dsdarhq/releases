@@ -1,0 +1,73 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "0.5.0",
+  "released": "2026-12-24T22:20:11Z",
+  "git_commit": "8100f34f517bf232d07eb4ad4c51112fa4ba07b6",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Activity: which device on your home network switched a light or changed a setting, when, and whether it worked.",
+      "Requests from other websites and from devices you marked as not yours are pointed out.",
+      "Management gives each browser a random mark (a cookie), so the list can tell two phones apart.",
+      "The Pi gets a database: rooms, photos, themes and history stay after a restart, and are in the daily backup.",
+      "Rooms with photos, where a tap on a light switches it, and Manage Locations to set them up.",
+      "Themes: one button sets several lights, one after another or slowly. A theme can start by itself at a time, sunrise or sunset.",
+      "What a light did, from the wall switch too. Automations leave a light alone for 2 hours after somebody set it by hand.",
+      "NFC tags: touching one opens its room or its light. Manage Locations sets them up.",
+      "On a phone, the menu is behind one button."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.19.0 <1.0.0",
+    "infrastructure": "1.4.0"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "1.0.0",
+      "TABLES_SETTING.sql": "1.0.0",
+      "SETTING.sql": "1.0.0",
+      "TABLES_DEVICE.sql": "1.1.0",
+      "TABLES_NETWORK.sql": "1.0.0",
+      "NETWORK.sql": "1.0.0",
+      "TABLES_ACTIVITY.sql": "1.0.0",
+      "ACTIVITY.sql": "1.0.0",
+      "TABLES_PLACE.sql": "1.1.0",
+      "TABLES_CONTROL.sql": "1.1.0",
+      "TABLES_PICTURE.sql": "1.0.0",
+      "TABLES_TAG.sql": "1.0.1",
+      "TABLES_THEME.sql": "1.0.0",
+      "TABLES_STATE.sql": "1.0.0",
+      "TABLES_AUTOMATION.sql": "1.0.0",
+      "HOME.sql": "1.1.0",
+      "TAG.sql": "1.0.0",
+      "THEME.sql": "1.1.0",
+      "STATE.sql": "1.1.0",
+      "AUTOMATION.sql": "1.0.0"
+    },
+    "owner_tables": [
+      "control",
+      "picture",
+      "hotspot",
+      "tag",
+      "theme",
+      "automation"
+    ]
+  },
+  "components": [
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "0.5.0",
+      "image": "ghcr.io/dsdarhq/management/web",
+      "digest": "sha256:8930169a4f9eef4765464666391473f23f408f687372592ec0746d4cdf5e5966"
+    },
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "0.5.0",
+      "image": "ghcr.io/dsdarhq/management/api",
+      "digest": "sha256:b8784c8b403d4d78f8579b377e8741837b093265cdefff53bfb14e5f12482934"
+    }
+  ]
+}
