@@ -1,0 +1,30 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "0.2.0",
+  "released": "2026-12-24T12:50:24Z",
+  "git_commit": "4136da4631676f9023239482c69e67576f208df7",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "A simple home page for everyday use; every setting moves under Administrator.",
+      "Take a test: a guided self-check (hearing check, sound match, severity) that suggests a plan.",
+      "Sessions, tests, plans and interactions are kept in one database. Your 0.1.0 history is carried over, and a copy is kept first.",
+      "Days and the daily limit follow your own time zone, set by the first browser that opens the home page.",
+      "Sound now plays through the Audio Injector board: the app turns its output on, after setting the board to a low volume."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.17.0 <1.0.0",
+    "infrastructure": "1.2.2"
+  },
+  "components": [
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "0.2.0",
+      "image": "ghcr.io/dsdarhq/tinnitus/web",
+      "digest": "sha256:7cfacadea34715d37d113f3ed4ebfd405fb1f54b710da44fd1b741c07c02970c"
+    }
+  ]
+}

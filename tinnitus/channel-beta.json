@@ -1,7 +1,7 @@
 {
   "index_schema": 1,
   "channel": "beta",
-  "generated": "2026-12-23T11:44:02Z",
+  "generated": "2026-12-24T12:50:29Z",
   "infrastructure": {
     "latest": "1.2.2",
     "manifest_url": "https://releases.dsdar.com/infra/1.2.2/manifest.json",
@@ -10,9 +10,9 @@
     "minimum_supported": "0.1.0-beta.1"
   },
   "application": {
-    "latest": "0.1.0",
-    "manifest_url": "https://releases.dsdar.com/tinnitus/app/0.1.0/manifest.json",
-    "manifest_sha256": "3e4ba5e845e37a71f1093fa0ad5d6cff3949fa0860a7319e061ba78ced568e5c",
+    "latest": "0.2.0",
+    "manifest_url": "https://releases.dsdar.com/tinnitus/app/0.2.0/manifest.json",
+    "manifest_sha256": "c4bcecf51a18d314946f458580cbbc32621ef83f3a88cb8aa0fbba45de00e5ea",
     "minimum_secure": "0.1.0",
     "minimum_supported": "0.1.0"
   }
