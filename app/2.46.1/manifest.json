@@ -1,0 +1,67 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.46.1",
+  "released": "2026-12-26T14:05:19Z",
+  "git_commit": "83b7a1cae7e03813b21d70cc62f5c58f70aefbeb",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "A location says \u2713 Tagged as soon as its sticker has been touched or written, also in a page that was already open. Before, a touch could go unrecorded when the phone's Wi-Fi was slow to wake up.",
+      "Touching a sticker that already opens the right page says so: there is nothing to write.",
+      "Writing a tag says when to hold the sticker there, and beeps when it's written."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.21.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.2.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.4.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.4.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.14.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.14.1",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.0.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.13.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.0.0",
+      "EXAMPLE.sql": "2.4.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.46.1",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:58a609e839963bb15e3e6c03cdec43dafa540522aa1252155e5fbbc72b391ee7"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.46.1",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:68b01c66a86f97d778a3214a80e6eeacc222d90e42430363a7954b4320eb81a0"
+    }
+  ]
+}
