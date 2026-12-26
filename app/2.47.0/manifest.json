@@ -1,0 +1,72 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.47.0",
+  "released": "2026-12-26T15:51:01Z",
+  "git_commit": "555aa13e177c60b10ed4b6477fe88abe3132bca5",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Printing QR codes has its own page. Storage locations has one button for it at the bottom, and the list is shorter without the checkboxes.",
+      "The page shows the locations not printed yet, and says which already have an NFC tag. Those aren't selected, as one of the two is enough.",
+      "After printing: Print again if nothing came out, or mark them as on their locations.",
+      "Select a location and you see its sub locations, then what's in it. Its tag is a button at the top: Add tag, or \u2713 Tagged. Tap it to print, write or change the tag.",
+      "Reports has Price lookups: what was searched and when, its value and the value before, and the stores that sell it. It also lists what hasn't been looked up yet.",
+      "The System page turns the nightly price lookup on or off. It stays as you had it, and it needs your AI key.",
+      "Choose what price lookups cover, by type and by area, and see at once how many things that is and about what it costs. Groceries, cleaning, and medical and personal care are left out to start with.",
+      "One thing can be included or left out by itself, with a checkbox on its page and in the report."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.21.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.2.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.6.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.6.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.16.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.14.1",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.0.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.15.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.2.0",
+      "EXAMPLE.sql": "2.4.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.47.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:bd52a69dc260a8b0d2e5d6da738b1d81d1eb002f93039c618008b11f1da705f7"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.47.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:f0eee30ee552a3f7229b68d9b896b5fc468b8bd3de53417d2864b484eea78dc5"
+    }
+  ]
+}
