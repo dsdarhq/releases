@@ -1,7 +1,7 @@
 {
   "index_schema": 1,
   "channel": "beta",
-  "generated": "2026-12-27T17:16:50Z",
+  "generated": "2026-12-27T19:18:50Z",
   "infrastructure": {
     "latest": "1.5.0",
     "manifest_url": "https://releases.dsdar.com/infra/1.5.0/manifest.json",
@@ -10,9 +10,9 @@
     "minimum_supported": "0.1.0-beta.1"
   },
   "application": {
-    "latest": "2.50.0",
-    "manifest_url": "https://releases.dsdar.com/app/2.50.0/manifest.json",
-    "manifest_sha256": "c3eb726726aa39544b59b4407a1e1bd76916c5cfe6d84900c78be69f440c2efd",
+    "latest": "2.51.0",
+    "manifest_url": "https://releases.dsdar.com/app/2.51.0/manifest.json",
+    "manifest_sha256": "3ce179d2faf990926ecb535e328f8ac966092cd0ee085332e35e73b5e0d518f0",
     "minimum_secure": "0.1.0-beta.1",
     "minimum_supported": "2.0.0"
   },
@@ -24,9 +24,9 @@
         "manifest_sha256": "306beac520bad96bbf77383a1ccd561cebd9b24430746005a480e121a7cfd4fd"
       },
       "application": {
-        "latest": "2.50.0",
-        "manifest_url": "https://releases.dsdar.com/app/2.50.0/manifest.json",
-        "manifest_sha256": "c3eb726726aa39544b59b4407a1e1bd76916c5cfe6d84900c78be69f440c2efd"
+        "latest": "2.51.0",
+        "manifest_url": "https://releases.dsdar.com/app/2.51.0/manifest.json",
+        "manifest_sha256": "3ce179d2faf990926ecb535e328f8ac966092cd0ee085332e35e73b5e0d518f0"
       }
     },
     "pi4": {
@@ -36,9 +36,9 @@
         "manifest_sha256": "306beac520bad96bbf77383a1ccd561cebd9b24430746005a480e121a7cfd4fd"
       },
       "application": {
-        "latest": "2.50.0",
-        "manifest_url": "https://releases.dsdar.com/app/2.50.0/manifest.json",
-        "manifest_sha256": "c3eb726726aa39544b59b4407a1e1bd76916c5cfe6d84900c78be69f440c2efd"
+        "latest": "2.51.0",
+        "manifest_url": "https://releases.dsdar.com/app/2.51.0/manifest.json",
+        "manifest_sha256": "3ce179d2faf990926ecb535e328f8ac966092cd0ee085332e35e73b5e0d518f0"
       }
     },
     "pi5": {
@@ -48,9 +48,9 @@
         "manifest_sha256": "306beac520bad96bbf77383a1ccd561cebd9b24430746005a480e121a7cfd4fd"
       },
       "application": {
-        "latest": "2.50.0",
-        "manifest_url": "https://releases.dsdar.com/app/2.50.0/manifest.json",
-        "manifest_sha256": "c3eb726726aa39544b59b4407a1e1bd76916c5cfe6d84900c78be69f440c2efd"
+        "latest": "2.51.0",
+        "manifest_url": "https://releases.dsdar.com/app/2.51.0/manifest.json",
+        "manifest_sha256": "3ce179d2faf990926ecb535e328f8ac966092cd0ee085332e35e73b5e0d518f0"
       }
     }
   }

@@ -1,0 +1,77 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.51.0",
+  "released": "2026-12-27T19:18:47Z",
+  "git_commit": "58734eff18a40dfd12b6bf52f8695c5d0875e480",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "New: Many things in one picture, on the home page and on Put away. Take a picture of a spice rack, a shelf or a cupboard, and the AI lists everything it sees, with a number on each thing.",
+      "Only what the AI isn't sure of asks you to pick a name. You can also name it later: it waits in the Inbox with its own piece of the picture.",
+      "Change how many with \u2212 and +, then put everything away with one button. Things you already have are added to, not made twice.",
+      "They can go in a place you have, or in a new one made from the picture, each thing on its own shelf.",
+      "Undo all takes everything back out. The list stays on your phone until you put it away, so nothing is lost if you leave the page.",
+      "This needs your own AI key, like reading a receipt. Only the picture is sent.",
+      "Editing an item: its type is now right under its name. On a large picture, the button now says Remove photo.",
+      "New: a $ next to an item's other icons. It turns green when a price or value is known. Tap it to see what the item is worth, where to buy it, and what it cost on your receipts.",
+      "You can type what you paid and your own value there. Your own value counts first in the reports.",
+      "Look up value now and Include in value lookups moved to the bottom of the item's page, so its locations come right after the item.",
+      "Does this belong to\u2026? now always highlights what the item is connected to, or Nothing.",
+      "When you find something and its picture shows where it is: \ud83d\udccd Move its spot, then tap the picture. For another picture or another area there is a link right there.",
+      "The Undo bar no longer comes up after every change. Edits can still be undone in Inbox, Recent changes."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.22.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.2.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.7.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.7.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.17.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.14.1",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.0.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.19.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.3.0",
+      "EXAMPLE.sql": "2.5.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.51.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:b9f3d9b8dc39ce94d586c6e66df245ec358e7a75be61f7950725212f9aad8d4a"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.51.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:2c4d58e4858156f217bcde35db93bf2a971b22cef7609ee5006fa70c30e4280f"
+    }
+  ]
+}
