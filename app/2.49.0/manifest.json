@@ -1,0 +1,73 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.49.0",
+  "released": "2026-12-27T16:56:47Z",
+  "git_commit": "0fce9641acc83869a03ba86825015d9a058ce7c1",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Every location of an item is its own card, with \u2212 and + for the amount and its expiry date. Changes save as you tap, and Undo takes the last one back.",
+      "A location that runs out stays on the page at 0, so you can set the amount when you restock. Not kept here removes it.",
+      "+ Add another location: pick one you used lately, or open an area to see the storage locations inside it. You can also add a new one there.",
+      "Put away shows the same cards for something you already have. For something new, one tap on a place puts it there.",
+      "Search shows every place an item is in, and how many are in each. If none are left, it says where it was kept.",
+      "Something kept just where it is starts being counted when you set more than one.",
+      "Want to enable quick scanning? is a small link at the bottom of the page on phones. It takes you through it one step at a time and checks that it worked.",
+      "A room's picture page starts with the picture: the heading above it is gone.",
+      "The System page says how the Pi is on your network: Wi-Fi, a network cable, or both. It needs Services 1.5.0."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.22.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.2.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.6.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.6.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.16.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.14.1",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.0.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.16.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.2.0",
+      "EXAMPLE.sql": "2.4.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.49.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:f3652c955a7ae279a6de5797c8fd611564a2638dc0736d22801060eeb784823e"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.49.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:72612daeb0a02538c94515a97a2faa195500e166b01826d326bb6a7d6a8e6589"
+    }
+  ]
+}
