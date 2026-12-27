@@ -1,0 +1,36 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "0.3.0",
+  "released": "2026-12-27T18:04:35Z",
+  "git_commit": "d04c6cc24873e4aa3d7eb69740c5d9ade22e634c",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "A fuller test: each ear on its own, how it began, sleep and mood, and a one-page profile to take to a doctor.",
+      "Type in a hearing test from a clinic, and the sound follows it.",
+      "Plans side by side with how good the evidence is, and a new plan: soft steady sound.",
+      "Read this plan: what happens over the days, weeks and months, which settings change, and the documents behind it.",
+      "Milestones: the app suggests the next step from your results, and you choose. Sessions pause if your answers show they should.",
+      "A progress report you can print.",
+      "The home page no longer shows \"testCard is not defined\" on a weak Wi-Fi: it waits for all its parts, asks again for a missing one, and says plainly if one still didn't arrive.",
+      "Systems check, under Administrator: shows whether the Pi, storage, sound board and headphones work, and the tongue device once it is plugged in.",
+      "Update now, under Administrator > System: see what's new and update this Pi from the page, as on the Inventory and Management Pis (needs the new card 0.1.1 once).",
+      "Resume or Stop tapped right after Pause is no longer lost.",
+      "Bench tests say what is happening and what you should hear, and you mark each one as worked or not. Picking a test loads it, so there is no Load button."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.17.0 <1.0.0",
+    "infrastructure": "1.2.2"
+  },
+  "components": [
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "0.3.0",
+      "image": "ghcr.io/dsdarhq/tinnitus/web",
+      "digest": "sha256:a131d8bb9027b4ba3f8571073817f80b31b68f56f543cd52e9ad05d448b585a8"
+    }
+  ]
+}
