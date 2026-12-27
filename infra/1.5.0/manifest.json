@@ -1,0 +1,75 @@
+{
+  "manifest_schema": 1,
+  "project": "infrastructure",
+  "version": "1.5.0",
+  "released": "2026-12-27T16:52:49Z",
+  "git_commit": "0fce9641acc83869a03ba86825015d9a058ce7c1",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "A Home Management Pi can bring a new device onto the home Wi-Fi by itself, without the maker's app. The first kind is Kasa switches, plugs and dimmers; other kinds can be added one by one.",
+      "An update waits a moment while a device is being connected, and Restart this Pi says no until it is done.",
+      "A new Pi can be set up with a network cable from the router: the setup page finds it, and asks for no Wi-Fi. Wi-Fi can still be set up as a spare.",
+      "A Pi on a network cable never opens its setup hotspot or stops the app, also when its Wi-Fi is gone. A Pi waiting on its hotspot comes back by itself when a cable is plugged in.",
+      "While the setup hotspot is on, the setup page answers only on the hotspot, not to others on the home network.",
+      "The setup page says which Wi-Fi this Pi can use: 2.4 GHz only (a Pi 3 B), or 2.4 and 5 GHz (a Pi 3 B+, 4 or 5). A network with one name on both shows both."
+    ]
+  },
+  "provides": {
+    "contract": ">=0.3.0 <0.22.0"
+  },
+  "supports": {
+    "hardware": [
+      "pi3b",
+      "pi3b+",
+      "pi4b"
+    ],
+    "os": [
+      {
+        "id": "debian",
+        "codename": "bookworm",
+        "arch": "arm64"
+      },
+      {
+        "id": "debian",
+        "codename": "trixie",
+        "arch": "arm64"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "bootstrap",
+      "kind": "asset",
+      "version": "1.5.0",
+      "url": "https://releases.dsdar.com/infra/1.5.0/bootstrap.sh",
+      "sha256": "c4bf09d5ef88c522c832bbc0fb5296c51271d37f520f8b69e89567dbb639e40a"
+    },
+    {
+      "name": "ansible-bundle",
+      "kind": "asset",
+      "version": "1.5.0",
+      "url": "https://releases.dsdar.com/infra/1.5.0/ansible-bundle.tar.gz",
+      "sha256": "d21583ffb36bc21274e1b215c06e756efc0151db3876c45c161d457f2a724208"
+    },
+    {
+      "name": "node-agent",
+      "kind": "image",
+      "version": "1.5.0",
+      "image": "ghcr.io/dsdarhq/inventory/node-agent",
+      "digest": "sha256:7aac231a8b1158d98af272b1ec0d512dd33d95e12a6dab2c5c7d4b31f1fbbfe6"
+    },
+    {
+      "name": "mysql",
+      "kind": "image",
+      "version": "8.4.13.1",
+      "image": "mysql",
+      "digest": "sha256:40cbe63f35f4ebcf8261d4bf3eceabce8a7d0043fef38b36315206a0c91a60ea"
+    },
+    {
+      "name": "docker-engine",
+      "kind": "pinned",
+      "version": "29.9.2"
+    }
+  ]
+}
