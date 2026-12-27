@@ -45,7 +45,7 @@ PY
 while [ $# -gt 0 ]; do
   case "$1" in
     --channel)  CHANNEL="${2:?}"; shift 2 ;;
-    --version)  VERSION="${2:?}"; shift 2 ;;
+    --version)  VERSION="${2:?}"; export INVENTORY_VERSION_PINNED=1; shift 2 ;;  # asked by hand: kept on a retry
     --dist-url) DIST_URL="${2:?}"; shift 2 ;;
     *)          BOOTSTRAP_ARGS+=("$1"); shift ;;
   esac
