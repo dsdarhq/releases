@@ -1,6 +1,6 @@
 {
   "index_schema": 1,
-  "generated": "2026-12-27T21:50:46Z",
+  "generated": "2026-12-27T21:53:44Z",
   "releases": [
     {
       "project": "application",
@@ -2541,7 +2541,7 @@
       "channels": [
         "beta"
       ],
-      "status": "current",
+      "status": "supported",
       "pi_models": [
         "pi3",
         "pi4"
@@ -2549,6 +2549,21 @@
       "published": "2026-12-23T02:55:53Z",
       "manifest_url": "https://releases.dsdar.com/image/1.1.0/kit.tar.gz",
       "manifest_sha256": "b6aaee9910128aee20455c77c3d7bea19f98eaa0b7f839c5fe2fee59bdbc9c6d"
+    },
+    {
+      "project": "image",
+      "version": "1.2.0",
+      "channels": [
+        "beta"
+      ],
+      "status": "current",
+      "pi_models": [
+        "pi3",
+        "pi4"
+      ],
+      "published": "2026-12-27T21:53:44Z",
+      "manifest_url": "https://releases.dsdar.com/image/1.2.0/kit.tar.gz",
+      "manifest_sha256": "0271221faa1b700e05ed4da39bac4b43fac6edc36094537c3c5c00501835822a"
     }
   ]
 }
