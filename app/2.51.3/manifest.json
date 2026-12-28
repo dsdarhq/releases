@@ -1,0 +1,68 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.51.3",
+  "released": "2026-12-28T19:11:13Z",
+  "git_commit": "3f4576fb64dabd331bb769243def93a2cbfb6f73",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "A cabinet with rows and columns: tap its 4 corner drawers on its picture, and every drawer is placed. Its page has a button for it: Show where they are on its picture.",
+      "A storage location's card gives its words the room, with its buttons side by side underneath.",
+      "Quick scanning: once the certificate works on your phone, the app switches you to the https:// address by itself, and says which address to use from now on.",
+      "A phone that is set up goes to https:// even when an old bookmark, a label or a tag opens the http:// one. Who's using it and your recent items come along."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.22.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.2.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.7.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.7.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.17.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.14.1",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.0.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.19.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.3.0",
+      "EXAMPLE.sql": "2.5.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.51.3",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:2f8c1b05cdd6bab0241d2f92a1e35ca5633676bac660d7df61a702ec6e29a76f"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.51.3",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:bacce3cb3eaf912459e7c6b09e282321bd45ef8fcf78997164adced87a8fcb19"
+    }
+  ]
+}
