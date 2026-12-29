@@ -1,6 +1,6 @@
 {
   "index_schema": 1,
-  "generated": "2026-12-29T16:56:48Z",
+  "generated": "2026-12-29T16:57:59Z",
   "releases": [
     {
       "project": "application",
@@ -1652,7 +1652,7 @@
         "stable",
         "beta"
       ],
-      "status": "current",
+      "status": "supported",
       "pi_models": [
         "pi3",
         "pi4",
@@ -1666,6 +1666,7 @@
       "project": "application",
       "version": "2.54.0",
       "channels": [
+        "stable",
         "beta"
       ],
       "status": "current",
