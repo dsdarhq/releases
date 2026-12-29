@@ -1,0 +1,71 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.53.0",
+  "released": "2026-12-29T15:20:47Z",
+  "git_commit": "4fcb2233e64557d25b86b82915bcc42fed05cd5b",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "A new storage location first asks which area of the house it is in, and is only made once you pick one.",
+      "A storage location shows its area on its card: tap it to move the location, with everything in it, to another area. Shelves and drawers go along.",
+      "Manage areas asks whether what you type is an area of the house, or a storage location like a pantry or cabinet.",
+      "An area can be inside another one, like a pantry off the kitchen.",
+      "Scan or snap it: when putting things in a chosen drawer or shelf, a picture of the thing itself works too. It is shown for your okay before it is put away.",
+      "A barcode nobody knows now offers Take a picture of it: the picture says what it is, and the barcode finds it next time.",
+      "A picture with a barcode in it finds the product by its barcode. Used up also takes a picture of what ran out."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.22.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.2.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.7.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.7.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.17.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.14.1",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.1.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.19.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.3.0",
+      "EXAMPLE.sql": "2.5.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.53.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:cedfd49123dd4b5fa11e981e3d1bd4881800339210f3b0be08a375af0461424e"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.53.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:6afb610b7414176792ef0c7fde1bcbc40c9da3526fcdc57402e8136020dcdeae"
+    }
+  ]
+}
