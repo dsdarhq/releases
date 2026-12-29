@@ -1,0 +1,78 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.55.0",
+  "released": "2026-12-29T20:30:05Z",
+  "git_commit": "a13ca0b717a97a837a1c926a73bb8c53b087dd51",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "When your AI account is out of credit, the app says so, instead of saying it doesn't know what the thing is.",
+      "A button opens your AI company's billing page. Come back to the app and it tries again by itself.",
+      "Pictures that waited are looked at as soon as the AI works again. You don't have to take them again.",
+      "A refused key, no AI set up, or an AI that can't be reached each get their own message, with what to do.",
+      "When the AI did look and couldn't tell, you see what would help, like a photo of the label.",
+      "The AI page has buttons to each company's billing page.",
+      "A picture's list of several things that is gone now says so, instead of Not found.",
+      "An area of the house, like the kitchen, has + Add a sub location on its page, and + Add beside its name in Storage locations.",
+      "A location you just made opens ready to be filled: scan or snap what goes in it, or add another.",
+      "+ Add storage starts with the area you narrowed the list to. You can still pick another.",
+      "A place with more than 15 things no longer lists them all at once. You see how many there are, a box to find one, and a button to show them.",
+      "The count and the find box include everything in the place, however many. Before, only the first 500 were listed.",
+      "After you remove an item, a button takes you back to where you were. Undo is a button there too.",
+      "Putting things away on many shelves: when one is done, Another shelf or drawer shows the rest of the cabinet. Tap one and carry on there."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.22.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.2.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.7.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.7.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.17.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.15.0",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.2.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.19.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.3.0",
+      "EXAMPLE.sql": "2.5.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.55.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:857128b4a31b0be339a207cd27244efe5ce34d04257a409d17582eabe99e93cc"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.55.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:c9bfa8cffcf851b9d28626f51667cfe4613a18d264f747c1d58febcf6ab07ef4"
+    }
+  ]
+}
