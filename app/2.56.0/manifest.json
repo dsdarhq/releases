@@ -1,0 +1,73 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.56.0",
+  "released": "2026-12-29T22:52:53Z",
+  "git_commit": "f8940c82222f1231a287d0d56df1c63312a69f25",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "A storage location you remove also leaves Recent, with the shelves and drawers that were in it. The same when another phone removed it.",
+      "A location that was renamed or moved shows its new name and place in Recent.",
+      "While the AI looks something up, one of eight little shows plays, picked at random, with how long it has been. Before, some places only changed the words on a button.",
+      "From a picture of several things, each one is cut out and becomes that item's photo when you put it away. You see it on the list first, and can choose the whole picture or none instead.",
+      "An item that already has a photo keeps it. Undo takes the new photos off again.",
+      "Used up: a barcode the app doesn't know asks which item it is on. Take a picture of the front or type the name, tap it, and next time the scan alone finds it.",
+      "Used up shows each match with its photo and brand, so jars that look alike are easier to tell apart.",
+      "A barcode saved on the wrong item can be taken off on the item's page.",
+      "The Home button and the title start Home clean, without the last search. Your searches are still in Recent."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.22.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.2.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.7.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.7.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.17.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.15.0",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.2.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.20.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.3.0",
+      "EXAMPLE.sql": "2.5.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.56.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:cb2d13f8946648afffdab94f072f96369ad530a04ac9a8f1cf9f1f1906e76904"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.56.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:603ed54fefc80dbb6e5b8c61d192dfc6c83a075b515614711064ce94561cd842"
+    }
+  ]
+}
