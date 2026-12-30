@@ -1,0 +1,74 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.58.0",
+  "released": "2026-12-30T23:09:35Z",
+  "git_commit": "0de66ab6239370631f4547e0d4e9d11b8e8f5480",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "A picture of two or more of the same thing: how many is counted for you. If you typed an amount already, yours stays.",
+      "In a picture of several things, the same product is one line with how many. Two that may be the same ask, and one tap counts them together.",
+      "What you have already is added to, instead of made a second time: from a picture, a typed name, or a list of many things. The place it is in now comes first.",
+      "When something is only like an item you have, the app asks: the same, or new? Your answer is remembered, so it asks once.",
+      "Not sure? Put it away anyway. It waits in Needs attention, with its name and the items it may be.",
+      "Adding to an item fills in its brand or photo when it has none. What you entered is never replaced.",
+      "Every area of the house can be picked as a location, also one nothing is in yet. No storage location is needed for a car in the garage.",
+      "For a machine, the app asks where it is parked or kept, with the areas of the house first. Its parts page says where it is.",
+      "Home is shorter: \"Many things in one picture\" is gone, as Scan or snap lists several things by itself. For a big shelf in up to 4 pictures, look on Put away.",
+      "Find parts & assemblies: the tick boxes are small now, with the name beside them."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.22.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.2.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.7.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.7.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.17.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.15.0",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.3.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.21.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.3.0",
+      "EXAMPLE.sql": "2.5.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.58.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:21066d534f008512898ca7ecf69939f9a1990035cd1a810f502090d64fc36cfb"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.58.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:a32595d316c25e29b87c0735b3d105510417c12b6cc479c30126a213006210eb"
+    }
+  ]
+}
