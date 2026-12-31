@@ -1,0 +1,70 @@
+{
+  "manifest_schema": 1,
+  "project": "infrastructure",
+  "version": "1.6.0",
+  "released": "2026-12-31T12:25:07Z",
+  "git_commit": "053d0580649f1f1564ef5cb33dc92fc89f3b7732",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "The Pi finds every DSDAR app on the home network, also new kinds, so each app can offer the others at the top of its pages."
+    ]
+  },
+  "provides": {
+    "contract": ">=0.3.0 <0.23.0"
+  },
+  "supports": {
+    "hardware": [
+      "pi3b",
+      "pi3b+",
+      "pi4b"
+    ],
+    "os": [
+      {
+        "id": "debian",
+        "codename": "bookworm",
+        "arch": "arm64"
+      },
+      {
+        "id": "debian",
+        "codename": "trixie",
+        "arch": "arm64"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "bootstrap",
+      "kind": "asset",
+      "version": "1.6.0",
+      "url": "https://releases.dsdar.com/infra/1.6.0/bootstrap.sh",
+      "sha256": "c4bf09d5ef88c522c832bbc0fb5296c51271d37f520f8b69e89567dbb639e40a"
+    },
+    {
+      "name": "ansible-bundle",
+      "kind": "asset",
+      "version": "1.6.0",
+      "url": "https://releases.dsdar.com/infra/1.6.0/ansible-bundle.tar.gz",
+      "sha256": "393dc15136967ca38b99caf4e7e4eeeb84b8a36c315d220e7a2bf067b1c21e01"
+    },
+    {
+      "name": "node-agent",
+      "kind": "image",
+      "version": "1.6.0",
+      "image": "ghcr.io/dsdarhq/inventory/node-agent",
+      "digest": "sha256:9df529cd51af254c97f7b136d2c4214cfa4d57ad43d3382a36b757e7ff5e942b"
+    },
+    {
+      "name": "mysql",
+      "kind": "image",
+      "version": "8.4.13.1",
+      "image": "mysql",
+      "digest": "sha256:40cbe63f35f4ebcf8261d4bf3eceabce8a7d0043fef38b36315206a0c91a60ea"
+    },
+    {
+      "name": "docker-engine",
+      "kind": "pinned",
+      "version": "29.9.2"
+    }
+  ]
+}
