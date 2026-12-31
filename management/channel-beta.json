@@ -1,7 +1,7 @@
 {
   "index_schema": 1,
   "channel": "beta",
-  "generated": "2026-12-31T20:04:18Z",
+  "generated": "2026-12-31T21:22:29Z",
   "infrastructure": {
     "latest": "1.6.0",
     "manifest_url": "https://releases.dsdar.com/infra/1.6.0/manifest.json",
@@ -10,9 +10,9 @@
     "minimum_supported": "0.1.0-beta.1"
   },
   "application": {
-    "latest": "0.8.1",
-    "manifest_url": "https://releases.dsdar.com/management/app/0.8.1/manifest.json",
-    "manifest_sha256": "e4ae950af299017cc7e1de3db27b19af837cf8794caa0d7893cf5b45b338f8bd",
+    "latest": "0.9.0",
+    "manifest_url": "https://releases.dsdar.com/management/app/0.9.0/manifest.json",
+    "manifest_sha256": "615d5b276adea61f4592f53f0129bdfdcdebef4ef3ba0377fdc806dedbc1cca8",
     "minimum_secure": "0.1.0",
     "minimum_supported": "0.1.0"
   }

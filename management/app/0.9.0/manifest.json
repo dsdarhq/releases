@@ -1,0 +1,79 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "0.9.0",
+  "released": "2026-12-31T21:22:25Z",
+  "git_commit": "1e8379575aa6afc6869a7759df033f39c7cdaa2d",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Network, new in the menu: the devices on your home network, with the name each is registered with, your own name for it, what it probably is, its maker and its IP address.",
+      "Network: it shows the last look at your network, with its date. The Pi can't look by itself yet, so it doesn't say who is here now.",
+      "Network: tap a device to name it, say whose it is, or check what answers on it.",
+      "Setting up a room: a photo's name shows only when the room has two or more photos."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.20.0 <1.0.0",
+    "infrastructure": "1.5.0"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "1.0.0",
+      "TABLES_SETTING.sql": "1.0.0",
+      "SETTING.sql": "1.0.0",
+      "TABLES_DEVICE.sql": "1.1.0",
+      "TABLES_NETWORK.sql": "1.0.0",
+      "NETWORK.sql": "1.2.0",
+      "TABLES_ACTIVITY.sql": "1.1.0",
+      "ACTIVITY.sql": "1.2.0",
+      "TABLES_PERSON.sql": "1.0.0",
+      "PERSON.sql": "1.0.0",
+      "TABLES_PLACE.sql": "1.1.0",
+      "TABLES_CONTROL.sql": "1.1.0",
+      "TABLES_PICTURE.sql": "1.0.0",
+      "TABLES_TAG.sql": "1.0.1",
+      "TABLES_THEME.sql": "1.0.0",
+      "TABLES_STATE.sql": "1.0.0",
+      "TABLES_AUTOMATION.sql": "1.0.0",
+      "TABLES_SCHEDULE.sql": "1.1.0",
+      "TABLES_NOTICE.sql": "1.0.0",
+      "HOME.sql": "1.3.0",
+      "TAG.sql": "1.0.0",
+      "THEME.sql": "1.1.0",
+      "STATE.sql": "1.1.0",
+      "AUTOMATION.sql": "1.0.0",
+      "SCHEDULE.sql": "1.1.0",
+      "NOTICE.sql": "1.0.0"
+    },
+    "owner_tables": [
+      "control",
+      "picture",
+      "hotspot",
+      "tag",
+      "theme",
+      "automation",
+      "control_schedule",
+      "person"
+    ]
+  },
+  "uses": [
+    "device-connect"
+  ],
+  "components": [
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "0.9.0",
+      "image": "ghcr.io/dsdarhq/management/web",
+      "digest": "sha256:f2cfabaa78e111ed60c0410fde93ab496445f35c73133573542df8da86c473eb"
+    },
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "0.9.0",
+      "image": "ghcr.io/dsdarhq/management/api",
+      "digest": "sha256:a3fa56ff2650547e658c11e86e73a08375aa72d5a37a15fd66964b1765856b7d"
+    }
+  ]
+}
