@@ -1,0 +1,74 @@
+{
+  "manifest_schema": 1,
+  "project": "infrastructure",
+  "version": "1.7.0",
+  "released": "2026-12-31T22:26:00Z",
+  "git_commit": "5adb20ba61caf0f3b6431bf95aaa4157ea9b95a7",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "When the home Wi-Fi is gone for 5 minutes, the Pi opens its setup hotspot by itself, so you can reach it. When the Wi-Fi is back, the Pi goes back to it by itself, usually within 2 minutes.",
+      "The Pi keeps a log of its Wi-Fi: each time it dropped, when it came back and how strong the signal was. Every DSDAR app can show it.",
+      "If the Wi-Fi drops 10 times in a day, the Pi stops trying: it opens the hotspot and says what to do, likeliest first: move it closer, use 2.4 GHz, plug in a network cable, or check the hardware.",
+      "The setup page can keep the Pi on 2.4 GHz, which reaches farther than 5 GHz.",
+      "A Pi on a network cable is left alone: its Wi-Fi drops are only noted."
+    ]
+  },
+  "provides": {
+    "contract": ">=0.3.0 <0.24.0"
+  },
+  "supports": {
+    "hardware": [
+      "pi3b",
+      "pi3b+",
+      "pi4b"
+    ],
+    "os": [
+      {
+        "id": "debian",
+        "codename": "bookworm",
+        "arch": "arm64"
+      },
+      {
+        "id": "debian",
+        "codename": "trixie",
+        "arch": "arm64"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "bootstrap",
+      "kind": "asset",
+      "version": "1.7.0",
+      "url": "https://releases.dsdar.com/infra/1.7.0/bootstrap.sh",
+      "sha256": "c4bf09d5ef88c522c832bbc0fb5296c51271d37f520f8b69e89567dbb639e40a"
+    },
+    {
+      "name": "ansible-bundle",
+      "kind": "asset",
+      "version": "1.7.0",
+      "url": "https://releases.dsdar.com/infra/1.7.0/ansible-bundle.tar.gz",
+      "sha256": "214f081fff8c58cdbb8f0df2e32c3b31874288a6412a27624bb86e94ec9cf3df"
+    },
+    {
+      "name": "node-agent",
+      "kind": "image",
+      "version": "1.7.0",
+      "image": "ghcr.io/dsdarhq/inventory/node-agent",
+      "digest": "sha256:713e586a4ba40b2fd0cd7c43e7c20a3e0cc370568733085bb5a44ee16ad0d0d6"
+    },
+    {
+      "name": "mysql",
+      "kind": "image",
+      "version": "8.4.13.1",
+      "image": "mysql",
+      "digest": "sha256:40cbe63f35f4ebcf8261d4bf3eceabce8a7d0043fef38b36315206a0c91a60ea"
+    },
+    {
+      "name": "docker-engine",
+      "kind": "pinned",
+      "version": "29.9.2"
+    }
+  ]
+}
