@@ -1,0 +1,65 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.59.0",
+  "released": "2026-12-31T12:29:40Z",
+  "git_commit": "053d0580649f1f1564ef5cb33dc92fc89f3b7732",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Apps, at the top of every page: the other DSDAR apps in your home, two taps away. Another inventory or Home Management shows up by itself, and one that is off says so. With only one app, there is no button."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.23.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.2.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.7.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.7.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.17.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.15.0",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.3.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.21.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.0.0",
+      "REPORT.sql": "2.3.0",
+      "EXAMPLE.sql": "2.5.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.59.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:47be02af5d8e37d40aecb2c1916eeed101b1706aaeb56c764c95858c2abda03c"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.59.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:7d772dc96d257a3e0b840392b0c6c6f91ffaa27569c42c2deaff5ab88c750888"
+    }
+  ]
+}
