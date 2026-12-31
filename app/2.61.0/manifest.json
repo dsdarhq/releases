@@ -1,0 +1,69 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.61.0",
+  "released": "2026-12-31T22:30:31Z",
+  "git_commit": "5adb20ba61caf0f3b6431bf95aaa4157ea9b95a7",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Give many things another name at once: on a location's page or on what a search found, tap Select, tick them or take All, and type the word, like \u201ccleaning product\u201d. It's added to the names they have, and Undo takes it off again.",
+      "A word for a whole bin: on its page, type what everything in there is also known as. The things in it get it, and so does anything you put in later, also in the places inside it. Tap the word to stop.",
+      "One word for one and for many: \u201ccleaning products\u201d finds what is called a cleaning product, and \u201cbatteries\u201d a battery.",
+      "System shows how the Pi's Wi-Fi has been: the signal, each time it dropped and when it came back. It needs Services 1.7.0.",
+      "Needs attention tells you when the Pi's Wi-Fi keeps dropping, with what to try: closer to the router, 2.4 GHz, a network cable, or the hardware."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.24.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.3.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.7.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.8.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.17.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.15.0",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.3.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.22.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.4.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.1.0",
+      "REPORT.sql": "2.3.0",
+      "EXAMPLE.sql": "2.5.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.61.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:f7259df8db655f6fe09d0d52de0ad4d93dfd71362451fc63f11fa1192ee842d7"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.61.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:76ff1b5aaca1ba229b8cd2fa8b8af0816d71a40ff6c02537053524f679d5e553"
+    }
+  ]
+}
