@@ -1,0 +1,79 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "0.8.1",
+  "released": "2026-12-31T20:04:15Z",
+  "git_commit": "cfa9bde935040ffc76062d0f003ca0f9627e7f34",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Activity: a planned shade counts as \"Worked\" only when it really got there. If it did not, the log and the home page say so.",
+      "Setting up a room: the page says that a tap anywhere on the photo adds a device. Tap the room's name to change it. One red button at the bottom removes the room, after asking.",
+      "Themes are made in a room, with that room's devices, and now take shades too. Making one moves nothing until you tap it.",
+      "A theme can dim lights slowly all the way down and then switch them off, such as \"Go to bed\" in 10 seconds."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.20.0 <1.0.0",
+    "infrastructure": "1.5.0"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "1.0.0",
+      "TABLES_SETTING.sql": "1.0.0",
+      "SETTING.sql": "1.0.0",
+      "TABLES_DEVICE.sql": "1.1.0",
+      "TABLES_NETWORK.sql": "1.0.0",
+      "NETWORK.sql": "1.1.0",
+      "TABLES_ACTIVITY.sql": "1.1.0",
+      "ACTIVITY.sql": "1.2.0",
+      "TABLES_PERSON.sql": "1.0.0",
+      "PERSON.sql": "1.0.0",
+      "TABLES_PLACE.sql": "1.1.0",
+      "TABLES_CONTROL.sql": "1.1.0",
+      "TABLES_PICTURE.sql": "1.0.0",
+      "TABLES_TAG.sql": "1.0.1",
+      "TABLES_THEME.sql": "1.0.0",
+      "TABLES_STATE.sql": "1.0.0",
+      "TABLES_AUTOMATION.sql": "1.0.0",
+      "TABLES_SCHEDULE.sql": "1.1.0",
+      "TABLES_NOTICE.sql": "1.0.0",
+      "HOME.sql": "1.3.0",
+      "TAG.sql": "1.0.0",
+      "THEME.sql": "1.1.0",
+      "STATE.sql": "1.1.0",
+      "AUTOMATION.sql": "1.0.0",
+      "SCHEDULE.sql": "1.1.0",
+      "NOTICE.sql": "1.0.0"
+    },
+    "owner_tables": [
+      "control",
+      "picture",
+      "hotspot",
+      "tag",
+      "theme",
+      "automation",
+      "control_schedule",
+      "person"
+    ]
+  },
+  "uses": [
+    "device-connect"
+  ],
+  "components": [
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "0.8.1",
+      "image": "ghcr.io/dsdarhq/management/web",
+      "digest": "sha256:5ffff0bb04fda0346cb4d442a0f06a6fb49c5189e1a6791abbcd61637cfe3b7e"
+    },
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "0.8.1",
+      "image": "ghcr.io/dsdarhq/management/api",
+      "digest": "sha256:cc26de190f06267d3deee80c1d551bd3aeaf76269e82f9bfa57c9c428bfd5d86"
+    }
+  ]
+}
