@@ -1,0 +1,70 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.60.0",
+  "released": "2026-12-31T19:58:05Z",
+  "git_commit": "d313a8d3d85486c2494b727dabad23f8e7729c89",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Putting something away from its storage location: the little show while the AI works out what it is now plays there too, a different one each time. You can still put it in without waiting. Look it up again, in Reports, has it as well.",
+      "Clearer icons: the small picture frame that looked like a broken picture is gone. Moving a spot has a pin, your photos have a folder, and pictures have a camera.",
+      "A storage location you just added: take its picture, add a tag or edit its details right there, before you put things in. The same three buttons are on every storage location's page.",
+      "Take a picture and something moves at once, until the next screen: no more wondering whether it worked. Go back while the AI is reading and it finishes anyway.",
+      "System shows the size of your database and files, how fast they grow, and how long the SD card has room. Needs attention warns you well before it's full, with what to do.",
+      "Your name under Who's using this? is remembered on this phone, on the plain and the secure address alike."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.23.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.2.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.7.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.7.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.17.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.15.0",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.3.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.21.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.3.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.1.0",
+      "REPORT.sql": "2.3.0",
+      "EXAMPLE.sql": "2.5.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.60.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:d4bf2c582e5c64331aefd5655e806411dd08263acb57ecf34e70d23221476d4e"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.60.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:ba73c0cd2a88848997c24a2cc6d83be35868d41fac19a6ec4ecbfd151c2d8ecf"
+    }
+  ]
+}
