@@ -1,0 +1,79 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "0.10.0",
+  "released": "2027-01-01T14:07:36Z",
+  "git_commit": "5531cd4e84f65dbb2014ff9a81e4de8d7dd16836",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Network: the Pi can now look at your network by itself, every 5 minutes. The page then says who is here now and who was here before.",
+      "Network: a new device shows within minutes of joining, marked New.",
+      "Network: the page says how often the Pi looks. How often is a setting; choosing it on the System page comes later.",
+      "On a Pi where the look isn't running yet, the page keeps showing the last look with its date."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.20.0 <1.0.0",
+    "infrastructure": "1.5.0"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "1.0.0",
+      "TABLES_SETTING.sql": "1.0.0",
+      "SETTING.sql": "1.0.0",
+      "TABLES_DEVICE.sql": "1.1.0",
+      "TABLES_NETWORK.sql": "1.0.0",
+      "NETWORK.sql": "1.3.0",
+      "TABLES_ACTIVITY.sql": "1.1.0",
+      "ACTIVITY.sql": "1.2.0",
+      "TABLES_PERSON.sql": "1.0.0",
+      "PERSON.sql": "1.0.0",
+      "TABLES_PLACE.sql": "1.1.0",
+      "TABLES_CONTROL.sql": "1.1.0",
+      "TABLES_PICTURE.sql": "1.0.0",
+      "TABLES_TAG.sql": "1.0.1",
+      "TABLES_THEME.sql": "1.0.0",
+      "TABLES_STATE.sql": "1.0.0",
+      "TABLES_AUTOMATION.sql": "1.0.0",
+      "TABLES_SCHEDULE.sql": "1.1.0",
+      "TABLES_NOTICE.sql": "1.0.0",
+      "HOME.sql": "1.3.0",
+      "TAG.sql": "1.0.0",
+      "THEME.sql": "1.1.0",
+      "STATE.sql": "1.1.0",
+      "AUTOMATION.sql": "1.0.0",
+      "SCHEDULE.sql": "1.1.0",
+      "NOTICE.sql": "1.0.0"
+    },
+    "owner_tables": [
+      "control",
+      "picture",
+      "hotspot",
+      "tag",
+      "theme",
+      "automation",
+      "control_schedule",
+      "person"
+    ]
+  },
+  "uses": [
+    "device-connect"
+  ],
+  "components": [
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "0.10.0",
+      "image": "ghcr.io/dsdarhq/management/web",
+      "digest": "sha256:59227ae72680f3ca1dbdc0e8658b0ef0fe67b5ab488c27f30d0773339dcfdda4"
+    },
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "0.10.0",
+      "image": "ghcr.io/dsdarhq/management/api",
+      "digest": "sha256:98ada34a57235fff9eb835b1f4d48a67f9e7f578ae03605adb06dff6c9bf49a1"
+    }
+  ]
+}
