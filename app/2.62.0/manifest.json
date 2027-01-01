@@ -1,0 +1,71 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.62.0",
+  "released": "2027-01-01T15:18:40Z",
+  "git_commit": "2f6b7e2880c2dbe415a29aecdcc9b33d26c86cb6",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Put something in a location by taking its picture: one button says where it goes, \u201cPut it in Paint shelf\u201d. Then it says \u201cIt's in Paint shelf\u201d, with the picture, and the camera stays closed until you want the next thing.",
+      "Leave before tapping that button and it still goes in that location. Cancel and \u201cNot this\u201d forget it. In the wrong place? \u201cChoose another place\u201d is right there.",
+      "Needs attention shows where a thing most likely goes, under it: where you put things last, and the location you made last. One tap puts it there, with Undo.",
+      "A location you just made is at the top when you choose where something goes, marked as new, with the area you last worked in open below it.",
+      "Nothing left is easy to see: \u201cNone left\u201d and \u201cNot in stock\u201d are red, on the item and in search.",
+      "An item you keep in stock says so on its card, with the level it warns at. Tap it to change the level or to stop keeping it in stock.",
+      "Home tells you when something you keep in stock ran out or is low, by name. It goes away once you put more away. Several are listed in Needs attention, under To restock."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.24.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.3.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.7.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.8.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.17.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.16.1",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.3.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.23.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.4.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.1.0",
+      "REPORT.sql": "2.3.0",
+      "EXAMPLE.sql": "2.5.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.62.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:f806cfa736765fc05f8aba2982c9611a8af9065a9e2e8d18d2f81fc07461b0f2"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.62.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:d26cee62ea954074e8e4189478964fc12ac8edddf4ead88b6e4362bb28fedcfb"
+    }
+  ]
+}
