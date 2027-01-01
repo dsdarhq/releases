@@ -1,0 +1,68 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "2.64.0",
+  "released": "2027-01-01T20:00:49Z",
+  "git_commit": "4adfba7cde05b97fc526125cf2b67870e9a8dede",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "Backups has \"Restore a backup\" on every Pi, also one you already use. It tests the backup, then shows what goes and what takes its place. Nothing changes until you type your owner email and the word REPLACE.",
+      "Changed your mind after a restore? For a month, \"Put back what was here before\" on Backups undoes it.",
+      "\"Test the newest backup\" on Backups shows whether it works: it loads it beside your inventory, counts your things and opens every picture. It's also tested by itself once a month; Needs attention says so if it fails.",
+      "Restoring over an inventory and testing need Services 1.8.0."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.7.0 <0.25.0",
+    "infrastructure": "0.2.0-beta.7"
+  },
+  "database": {
+    "scripts": {
+      "TABLES_SYSTEM.sql": "2.0.0",
+      "TABLES_SECURITY.sql": "2.0.0",
+      "TABLES_REF.sql": "2.0.0",
+      "TABLES_MEDIA.sql": "2.0.0",
+      "TABLES_PLACE.sql": "2.3.0",
+      "TABLES_VENDOR.sql": "2.2.0",
+      "TABLES_ITEM.sql": "2.7.0",
+      "TABLES_LOG.sql": "2.0.0",
+      "TABLES_IDENTIFY.sql": "2.0.0",
+      "TABLES_AI.sql": "2.0.0",
+      "TABLES_MACHINE.sql": "2.1.0",
+      "TABLES_UPGRADE.sql": "2.8.0",
+      "TABLES_KEYS.sql": "2.4.0",
+      "TABLE_SEED.sql": "2.17.0",
+      "TABLE_MACHINE_SEED.sql": "2.1.0",
+      "SYSTEM.sql": "2.3.0",
+      "SECURITY.sql": "2.0.0",
+      "PLACE.sql": "2.17.0",
+      "MEDIA.sql": "2.0.0",
+      "IDENTIFY.sql": "2.3.0",
+      "AI.sql": "2.0.0",
+      "ITEM.sql": "2.23.0",
+      "ATTRIBUTE.sql": "2.2.0",
+      "VENDOR.sql": "2.4.0",
+      "MACHINE.sql": "2.4.0",
+      "LOG.sql": "2.1.0",
+      "REPORT.sql": "2.3.0",
+      "EXAMPLE.sql": "2.5.0"
+    }
+  },
+  "components": [
+    {
+      "name": "api",
+      "kind": "image",
+      "version": "2.64.0",
+      "image": "ghcr.io/dsdarhq/inventory/api",
+      "digest": "sha256:93d7973b83021dda8a28197be885a62efa677bd691500be427152cc9ab662b7b"
+    },
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "2.64.0",
+      "image": "ghcr.io/dsdarhq/inventory/web",
+      "digest": "sha256:be9831796d2541df13cac77dfeab9940c0a5399e9d4066b7e5ffc5121eb12c67"
+    }
+  ]
+}
