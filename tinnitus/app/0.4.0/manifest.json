@@ -1,0 +1,26 @@
+{
+  "manifest_schema": 1,
+  "project": "application",
+  "version": "0.4.0",
+  "released": "2027-01-01T15:35:08Z",
+  "git_commit": "c857f1dec6e5ad599502b2a2e80e5fd9cae3bade",
+  "update": {
+    "type": "recommended",
+    "notes": [
+      "The Pi's Wi-Fi log, under Administrator > System: drops, its own setup hotspot and coming back, day by day. While the Wi-Fi keeps dropping, every page says so and what to try (needs Services 1.7.0)."
+    ]
+  },
+  "requires": {
+    "contract": ">=0.17.0 <1.0.0",
+    "infrastructure": "1.2.2"
+  },
+  "components": [
+    {
+      "name": "web",
+      "kind": "image",
+      "version": "0.4.0",
+      "image": "ghcr.io/dsdarhq/tinnitus/web",
+      "digest": "sha256:69bbcc322dac29ef5125e3fbdb361f4834018622775a716a6c3ff5e252a61870"
+    }
+  ]
+}
